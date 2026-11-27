@@ -1,7 +1,7 @@
-Internet Access Control for OpenWrt
+Internet Access Control for OpenWrt-for Firewall4
 ===================================
 
-This software is designed for OpwnWrt routers.
+This software is designed for OpwnWrt routers,and update for firewall4.
 It allows you to restrict the internet access for specific hosts in your LAN.
 You can block the internet access permanently or on schedule basis for any MAC address.
 The schedule contains the  time of a day and the days of the week.
